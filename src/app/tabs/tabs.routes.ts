@@ -8,27 +8,27 @@ export const routes: Routes = [
     component: TabsPage,
     children: [
       {
-        path: 'tab1',
-        loadComponent: () => import('../tab1/tab1.page').then((m) => m.Tab1Page),
+        path: 'pokedex',
+        loadComponent: () => import('../pokedex/pokedex.page').then((m) => m.PokedexPage),
       },
       {
-        path: 'tab2',
-        loadComponent: () => import('../tab2/tab2.page').then((m) => m.Tab2Page),
+        path: 'equipo',
+        loadComponent: () => import('../equipo/equipo.page').then((m) => m.EquipoPage),
       },
       {
-        path: 'tab3',
-        loadComponent: () => import('../tab3/tab3.page').then((m) => m.Tab3Page),
+        path: 'tipos',
+        loadComponent: () => import('../tipos/tipos.page').then((m) => m.TiposPage),
       },
       {
         path: '',
-        redirectTo: '/tabs/tab1',
+        redirectTo: '/tabs/pokedex',
         pathMatch: 'full',
       },
     ],
   },
   {
     path: '',
-    redirectTo: '/tabs/tab1',
+    redirectTo: '/tabs/pokedex',
     pathMatch: 'full',
   },
 ];
