@@ -8,8 +8,8 @@ export const routes: Routes = [
     component: TabsPage,
     children: [
       {
-        path: 'tab1',
-        loadComponent: () => import('../tab1/tab1.page').then((m) => m.Tab1Page),
+        path: 'pokedex',
+        loadComponent: () => import('../pokedex/pokedex.page').then((m) => m.PokedexPage),
       },
       {
         path: 'tab2',
@@ -21,7 +21,7 @@ export const routes: Routes = [
       },
       {
         path: '',
-        redirectTo: '/tabs/tab1',
+        redirectTo: '/tabs/pokedex',
         pathMatch: 'full',
       },
     ],
