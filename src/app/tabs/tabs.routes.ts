@@ -16,8 +16,8 @@ export const routes: Routes = [
         loadComponent: () => import('../equipo/equipo.page').then((m) => m.EquipoPage),
       },
       {
-        path: 'tab3',
-        loadComponent: () => import('../tab3/tab3.page').then((m) => m.Tab3Page),
+        path: 'tipos',
+        loadComponent: () => import('../tipos/tipos.page').then((m) => m.TiposPage),
       },
       {
         path: '',
