@@ -1,14 +1,69 @@
-import { Component } from '@angular/core';
-import { IonHeader, IonToolbar, IonTitle, IonContent } from '@ionic/angular';
+import { Component, OnInit, signal } from '@angular/core';
+import {
+  IonHeader,
+  IonToolbar,
+  IonTitle,
+  IonContent,
+  IonList,
+  IonItem,
+  IonLabel,
+  IonSpinner,
+  IonButton,
+} from '@ionic/angular';
 
-import { ExploreContainerComponent } from '../explore-container/explore-container.component';
+import { Pokemon } from '../models/pokemon.model';
+import { PokedexService } from '../services/pokedex.service';
 
+/**
+ * Pantalla principal: muestra el listado de pokémon de la 5ª generación.
+ */
 @Component({
   selector: 'app-pokedex',
   templateUrl: 'pokedex.page.html',
   styleUrls: ['pokedex.page.scss'],
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, ExploreContainerComponent],
+  imports: [
+    IonHeader,
+    IonToolbar,
+    IonTitle,
+    IonContent,
+    IonList,
+    IonItem,
+    IonLabel,
+    IonSpinner,
+    IonButton,
+  ],
 })
-export class PokedexPage {
-  constructor() {}
+export class PokedexPage implements OnInit {
+  /*
+   * Estado de la pantalla. Se usan signals para que la vista se actualice
+   * al cambiar los datos, ya que la aplicación funciona sin zone.js.
+   */
+  pokemon = signal<Pokemon[]>([]);
+  /** Indica si la petición está en curso. */
+  cargando = signal(true);
+  /** Indica si la última petición falló. */
+  hayError = signal(false);
+
+  constructor(private pokedexService: PokedexService) {}
+
+  ngOnInit(): void {
+    this.cargarPokemon();
+  }
+
+  /** Solicita los datos al servicio y actualiza el estado de la pantalla. */
+  cargarPokemon(): void {
+    this.cargando.set(true);
+    this.hayError.set(false);
+
+    this.pokedexService.obtenerPokemon().subscribe({
+      next: (datos) => {
+        this.pokemon.set(datos);
+        this.cargando.set(false);
+      },
+      error: () => {
+        this.hayError.set(true);
+        this.cargando.set(false);
+      },
+    });
+  }
 }
