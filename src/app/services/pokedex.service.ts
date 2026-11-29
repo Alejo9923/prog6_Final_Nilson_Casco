@@ -15,7 +15,7 @@ export class PokedexService {
 
   constructor(private http: HttpClient) {}
 
-  /** Devuelve la lista completa de pokémon de la 5ª generación. */
+  /** Devuelve la lista completa de pokémon */
   obtenerPokemon(): Observable<Pokemon[]> {
     return this.http.get<Pokemon[]>(this.url);
   }
