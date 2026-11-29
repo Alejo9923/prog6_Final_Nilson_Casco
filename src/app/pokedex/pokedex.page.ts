@@ -1,14 +1,15 @@
+import { colorDelTipo } from '../utils/tipos';
 import { Component, OnInit, signal } from '@angular/core';
 import {
   IonHeader,
   IonToolbar,
   IonTitle,
   IonContent,
-  IonList,
-  IonItem,
-  IonLabel,
   IonSpinner,
   IonButton,
+  IonGrid, IonRow, IonCol,
+  IonCard, IonCardContent,
+  IonChip,
 } from '@ionic/angular';
 
 import { Pokemon } from '../models/pokemon.model';
@@ -26,11 +27,11 @@ import { PokedexService } from '../services/pokedex.service';
     IonToolbar,
     IonTitle,
     IonContent,
-    IonList,
-    IonItem,
-    IonLabel,
     IonSpinner,
     IonButton,
+    IonGrid, IonRow, IonCol,
+    IonCard, IonCardContent,
+    IonChip
   ],
 })
 export class PokedexPage implements OnInit {
@@ -65,5 +66,10 @@ export class PokedexPage implements OnInit {
         this.cargando.set(false);
       },
     });
+  }
+
+  /** Color de fondo del chip de un tipo (se usa desde la plantilla). */
+  colorTipo(tipo: string): string {
+    return colorDelTipo(tipo);
   }
 }

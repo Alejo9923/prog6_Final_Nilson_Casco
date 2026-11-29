@@ -16,12 +16,25 @@
       <ion-button (click)="cargarPokemon()">Reintentar</ion-button>
     </div>
   } @else {
-    <ion-list>
-      @for (p of pokemon(); track p.id) {
-        <ion-item>
-          <ion-label>{{ p.nombre }}</ion-label>
-        </ion-item>
-      }
-    </ion-list>
+    <ion-grid>
+      <ion-row>
+        @for (p of pokemon(); track p.id) {
+          <ion-col size="6" size-md="4" size-lg="3">
+            <ion-card>
+              <ion-card-content>
+                <img class="sprite" [src]="p.sprite" [alt]="p.nombre" loading="lazy" />
+                <span class="numero">N.º {{ p.id }}</span>
+                <h2 class="nombre">{{ p.nombre }}</h2>
+                <div class="tipos">
+                  @for (tipo of p.tipos; track tipo) {
+                    <ion-chip [style.--background]="colorTipo(tipo)">{{ tipo }}</ion-chip>
+                  }
+                </div>
+              </ion-card-content>
+            </ion-card>
+          </ion-col>
+        }
+      </ion-row>
+    </ion-grid>
   }
 </ion-content>
