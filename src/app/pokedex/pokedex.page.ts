@@ -10,6 +10,7 @@ import {
   IonGrid, IonRow, IonCol,
   IonCard, IonCardContent,
   IonChip,
+  IonModal, IonButtons
 } from '@ionic/angular';
 
 import { Pokemon } from '../models/pokemon.model';
@@ -31,7 +32,8 @@ import { PokedexService } from '../services/pokedex.service';
     IonButton,
     IonGrid, IonRow, IonCol,
     IonCard, IonCardContent,
-    IonChip
+    IonChip,
+    IonModal, IonButtons,
   ],
 })
 export class PokedexPage implements OnInit {
@@ -40,10 +42,19 @@ export class PokedexPage implements OnInit {
    * al cambiar los datos, ya que la aplicación funciona sin zone.js.
    */
   pokemon = signal<Pokemon[]>([]);
+
   /** Indica si la petición está en curso. */
   cargando = signal(true);
+
   /** Indica si la última petición falló. */
   hayError = signal(false);
+
+  /** Pokémon cuyo detalle se muestra en el modal. */
+  seleccionado = signal<Pokemon | null>(null);
+
+  /** Controla si el modal está abierto. Es independiente de `seleccionado`
+   *  para que el contenido no desaparezca durante la animación de cierre. */
+  detalleAbierto = signal(false);
 
   constructor(private pokedexService: PokedexService) {}
 
@@ -71,5 +82,16 @@ export class PokedexPage implements OnInit {
   /** Color de fondo del chip de un tipo (se usa desde la plantilla). */
   colorTipo(tipo: string): string {
     return colorDelTipo(tipo);
+  }
+
+  /** Abre el modal con el detalle del pokémon indicado. */
+  abrirDetalle(pokemon: Pokemon): void {
+    this.seleccionado.set(pokemon);
+    this.detalleAbierto.set(true);
+  }
+
+  /** Cierra el modal de detalle. */
+  cerrarDetalle(): void {
+    this.detalleAbierto.set(false);
   }
 }
