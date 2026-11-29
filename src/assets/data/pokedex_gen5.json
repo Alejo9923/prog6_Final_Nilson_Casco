@@ -1,0 +1,1480 @@
+[
+  {
+    "id": 494,
+    "nombre": "Victini",
+    "tipos": [
+      "Psíquico",
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/494.png",
+    "descripcion": "Cuando Victini comparte su energía ilimitada, esa persona o Pokémon irradia abundante poder."
+  },
+  {
+    "id": 495,
+    "nombre": "Snivy",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png",
+    "descripcion": "Sintetiza la luz del sol que recoge con su cola. Esta se le queda abatida cuando le fallan las energías."
+  },
+  {
+    "id": 496,
+    "nombre": "Servine",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+    "descripcion": "Cuando su cuerpo está sucio, no puede realizar la fotosíntesis con sus hojas, así que cuida mucho su higiene personal."
+  },
+  {
+    "id": 497,
+    "nombre": "Serperior",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png",
+    "descripcion": "Detiene los movimientos del rival con una sola mirada. Expande la energía solar dentro de su cuerpo."
+  },
+  {
+    "id": 498,
+    "nombre": "Tepig",
+    "tipos": [
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png",
+    "descripcion": "Le encanta comer bayas tostadas, pero a veces se emociona demasiado y termina churruscándolas."
+  },
+  {
+    "id": 499,
+    "nombre": "Pignite",
+    "tipos": [
+      "Fuego",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
+    "descripcion": "Cuando las llamas de su interior se avivan, aumenta su velocidad y agilidad. Emite humo si está en peligro."
+  },
+  {
+    "id": 500,
+    "nombre": "Emboar",
+    "tipos": [
+      "Fuego",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
+    "descripcion": "Posee una tupida barba fogosa. Es tanto rápido como poderoso, y su principal baza es la lucha cuerpo a cuerpo."
+  },
+  {
+    "id": 501,
+    "nombre": "Oshawott",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/501.png",
+    "descripcion": "Ataca con la vieira de su ombligo. En cuanto para un ataque, pasa al contraataque sin dilación."
+  },
+  {
+    "id": 502,
+    "nombre": "Dewott",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/502.png",
+    "descripcion": "Tras un exhaustivo entrenamiento, Dewott puede dominar diversas técnicas para usar con sus vieiras."
+  },
+  {
+    "id": 503,
+    "nombre": "Samurott",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/503.png",
+    "descripcion": "Derriba a su rival con un solo tajo del sable que lleva en su coraza. Acalla al enemigo con una simple mirada."
+  },
+  {
+    "id": 504,
+    "nombre": "Patrat",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
+    "descripcion": "Aunque es un Pokémon muy precavido y siempre hay uno montando guardia, si se acercan por detrás, no se dará cuenta."
+  },
+  {
+    "id": 505,
+    "nombre": "Watchog",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
+    "descripcion": "Ataca lanzando las semillas de las bayas que acumula en sus mofletes. Su cola se tensa al avistar a un enemigo."
+  },
+  {
+    "id": 506,
+    "nombre": "Lillipup",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+    "descripcion": "Muestra una inteligencia muy superior a la media de los niños humanos. No olvida ni el amor ni los malos tratos que recibe."
+  },
+  {
+    "id": 507,
+    "nombre": "Herdier",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png",
+    "descripcion": "El pelaje negro que lo recubre es tan denso y elástico que puede repeler incluso los colmillos más afilados."
+  },
+  {
+    "id": 508,
+    "nombre": "Stoutland",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png",
+    "descripcion": "Sus impresionantes bigotes son su orgullo. Entre los de su especie se establece una jerarquía según su longitud."
+  },
+  {
+    "id": 509,
+    "nombre": "Purrloin",
+    "tipos": [
+      "Siniestro"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
+    "descripcion": "Una vez que ha logrado distraer al rival mediante sus gestos adorables, lo araña de improviso con las garras mientras muestra un semblante risueño."
+  },
+  {
+    "id": 510,
+    "nombre": "Liepard",
+    "tipos": [
+      "Siniestro"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png",
+    "descripcion": "Libra disputas territoriales con los Thievul. Se acerca a sus rivales por la espalda sin hacer el menor ruido."
+  },
+  {
+    "id": 511,
+    "nombre": "Pansage",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/511.png",
+    "descripcion": "Es todo un experto en la búsqueda de bayas y es tan gentil que las comparte con todos sus compañeros."
+  },
+  {
+    "id": 512,
+    "nombre": "Simisage",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+    "descripcion": "Pokémon muy temperamental que lucha con su cola revestida de púas. Las hojas de su cabeza están muy amargas."
+  },
+  {
+    "id": 513,
+    "nombre": "Pansear",
+    "tipos": [
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/513.png",
+    "descripcion": "Vive en cuevas volcánicas. El interior de su mata de pelo arde, llegando a alcanzar hasta 300 °C."
+  },
+  {
+    "id": 514,
+    "nombre": "Simisear",
+    "tipos": [
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png",
+    "descripcion": "Cuando se emociona, echa chispas por la cola y la cabeza, y calienta su cuerpo. Por alguna razón le encantan los dulces."
+  },
+  {
+    "id": 515,
+    "nombre": "Panpour",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png",
+    "descripcion": "La acuosidad que acumula en su mata de pelo es rica en nutrientes, ideal para regar plantas y que crezcan mucho."
+  },
+  {
+    "id": 516,
+    "nombre": "Simipour",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
+    "descripcion": "Le encantan los lugares con agua limpia. Cuando desciende el nivel de agua de su pelo, se abastece a través de su cola."
+  },
+  {
+    "id": 517,
+    "nombre": "Munna",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png",
+    "descripcion": "El humo que despide cambia de color en función del sueño que haya consumido. Si es alegre, será rosa, o negruzco en el caso de una pesadilla."
+  },
+  {
+    "id": 518,
+    "nombre": "Musharna",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/518.png",
+    "descripcion": "Siempre está soñando o adormecido. Se pone de muy mal humor al despertar, por lo que es mejor no perturbarlo."
+  },
+  {
+    "id": 519,
+    "nombre": "Pidove",
+    "tipos": [
+      "Normal",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/519.png",
+    "descripcion": "Es muy olvidadizo y no demasiado avispado, pero muchos Entrenadores le tienen simpatía por su carácter afable y sincero."
+  },
+  {
+    "id": 520,
+    "nombre": "Tranquill",
+    "tipos": [
+      "Normal",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
+    "descripcion": "Posee una mente ágil y muy buena memoria. Tal vez por eso muchos repartidores lo eligen como compañero."
+  },
+  {
+    "id": 521,
+    "nombre": "Unfezant",
+    "tipos": [
+      "Normal",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/521.png",
+    "descripcion": "Es un Pokémon muy inteligente y orgulloso. Se tiene en alta estima a aquellos que se convierten en sus Entrenadores."
+  },
+  {
+    "id": 522,
+    "nombre": "Blitzle",
+    "tipos": [
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/522.png",
+    "descripcion": "Su crin brilla cuando emite una descarga eléctrica. Se comunica con los suyos mediante el ritmo y el número de brillos."
+  },
+  {
+    "id": 523,
+    "nombre": "Zebstrika",
+    "tipos": [
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/523.png",
+    "descripcion": "Su velocidad se asemeja a la de un rayo. Si corre al máximo, se dejan oír truenos por doquier."
+  },
+  {
+    "id": 524,
+    "nombre": "Roggenrola",
+    "tipos": [
+      "Roca"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png",
+    "descripcion": "Se dirige hacia cualquier sonido que perciba. Es ligeramente cálido al tacto, debido al efecto de su núcleo energético."
+  },
+  {
+    "id": 525,
+    "nombre": "Boldore",
+    "tipos": [
+      "Roca"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png",
+    "descripcion": "Se vale del sonido para percibir el entorno. Si alguien despierta su ira, lo perseguirá sin cambiar la orientación del cuerpo."
+  },
+  {
+    "id": 526,
+    "nombre": "Gigalith",
+    "tipos": [
+      "Roca"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/526.png",
+    "descripcion": "Las bolas de energía que lanza solo en días soleados son tan potentes que pueden hacer saltar un camión por los aires."
+  },
+  {
+    "id": 527,
+    "nombre": "Woobat",
+    "tipos": [
+      "Psíquico",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/527.png",
+    "descripcion": "Emite ultrasonidos mientras revolotea en busca de los Pokémon insecto con los que se sustenta."
+  },
+  {
+    "id": 528,
+    "nombre": "Swoobat",
+    "tipos": [
+      "Psíquico",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png",
+    "descripcion": "En algunas regiones se venera a este Pokémon, ya que consideran la forma de su nariz como un símbolo de felicidad."
+  },
+  {
+    "id": 529,
+    "nombre": "Drilbur",
+    "tipos": [
+      "Tierra"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/529.png",
+    "descripcion": "Su costumbre de horadar túneles bajo tierra le ha granjeado la antipatía de los agricultores, ya que puede echar a perder cosechas enteras."
+  },
+  {
+    "id": 530,
+    "nombre": "Excadrill",
+    "tipos": [
+      "Tierra",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/530.png",
+    "descripcion": "Se lo conoce como el Rey del Taladro. Puede horadar túneles bajo tierra a una velocidad de 150 km/h."
+  },
+  {
+    "id": 531,
+    "nombre": "Audino",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png",
+    "descripcion": "Un Pokémon gentil que es capaz de comprender los sentimientos y averiguar el estado de salud de todo aquel que toque con sus antenas."
+  },
+  {
+    "id": 532,
+    "nombre": "Timburr",
+    "tipos": [
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
+    "descripcion": "Cuando logra transportar una viga de madera que triplica su altura y peso, es señal de que va a evolucionar."
+  },
+  {
+    "id": 533,
+    "nombre": "Gurdurr",
+    "tipos": [
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/533.png",
+    "descripcion": "Blande vigas de acero con gran destreza, pero la construcción no se le da muy bien; de hecho, su especialidad es la demolición."
+  },
+  {
+    "id": 534,
+    "nombre": "Conkeldurr",
+    "tipos": [
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png",
+    "descripcion": "Cuando decide ponerse en serio, suelta sus pilares de hormigón y se abalanza sobre el rival con solo un puño como arma."
+  },
+  {
+    "id": 535,
+    "nombre": "Tympole",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/535.png",
+    "descripcion": "Se comunica con los suyos mediante ondas sonoras. Su grito de alerta es imperceptible para los humanos y el resto de los Pokémon."
+  },
+  {
+    "id": 536,
+    "nombre": "Palpitoad",
+    "tipos": [
+      "Agua",
+      "Tierra"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/536.png",
+    "descripcion": "A veces emiten un bello canto. Cuanto mayores son las protuberancias del cuerpo, más extenso es su registro vocal."
+  },
+  {
+    "id": 537,
+    "nombre": "Seismitoad",
+    "tipos": [
+      "Agua",
+      "Tierra"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
+    "descripcion": "Las vibraciones de sus bultos resultan perfectas para dar masajes, lo que lo ha hecho muy popular entre la tercera edad."
+  },
+  {
+    "id": 538,
+    "nombre": "Throh",
+    "tipos": [
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/538.png",
+    "descripcion": "Entrenan en grupos de cinco individuos. Si alguno es incapaz de seguir el ritmo, arroja el cinturón y abandona la cuadrilla."
+  },
+  {
+    "id": 539,
+    "nombre": "Sawk",
+    "tipos": [
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
+    "descripcion": "Cuando un Sawk ha entrenado duro, es capaz de separar las aguas del océano con la potencia de sus técnicas de kárate."
+  },
+  {
+    "id": 540,
+    "nombre": "Sewaddle",
+    "tipos": [
+      "Bicho",
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png",
+    "descripcion": "Usa hojas como material para fabricar su propia ropa, por lo que los diseñadores más famosos los tienen como mascota."
+  },
+  {
+    "id": 541,
+    "nombre": "Swadloon",
+    "tipos": [
+      "Bicho",
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/541.png",
+    "descripcion": "Se guarece del frío envolviéndose en hojas. Se desplaza por el bosque comiendo a su paso las hojas caídas."
+  },
+  {
+    "id": 542,
+    "nombre": "Leavanny",
+    "tipos": [
+      "Bicho",
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png",
+    "descripcion": "Calienta sus huevos con el calor desprendido por el humus. Hace mantillas con las hojas para Sewaddle."
+  },
+  {
+    "id": 543,
+    "nombre": "Venipede",
+    "tipos": [
+      "Bicho",
+      "Veneno"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png",
+    "descripcion": "Sus colmillos contienen un veneno letal. Si encuentra una presa que parece comestible, se abalanza sobre ella sin pensárselo dos veces."
+  },
+  {
+    "id": 544,
+    "nombre": "Whirlipede",
+    "tipos": [
+      "Bicho",
+      "Veneno"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png",
+    "descripcion": "Se defiende con su duro caparazón y sus púas venenosas mientras acumula la energía necesaria para evolucionar."
+  },
+  {
+    "id": 545,
+    "nombre": "Scolipede",
+    "tipos": [
+      "Bicho",
+      "Veneno"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/545.png",
+    "descripcion": "Las disputas territoriales con Centiskorch son extremadamente violentas. El perdedor se convierte en la presa del ganador."
+  },
+  {
+    "id": 546,
+    "nombre": "Cottonee",
+    "tipos": [
+      "Planta",
+      "Hada"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/546.png",
+    "descripcion": "Combinando los algodones de los Cottonee y Eldegoss se obtiene una tela exquisita, que usan las marcas más exclusivas."
+  },
+  {
+    "id": 547,
+    "nombre": "Whimsicott",
+    "tipos": [
+      "Planta",
+      "Hada"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
+    "descripcion": "Su algodón se expande cuando recibe los rayos del sol, pero acaba desprendiéndose si se vuelve demasiado voluminoso."
+  },
+  {
+    "id": 548,
+    "nombre": "Petilil",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/548.png",
+    "descripcion": "Cuanto más sano está este Pokémon, más intenso se vuelve el color de sus hojas. A veces se asienta en huertos o jardines de flores bien cuidados."
+  },
+  {
+    "id": 549,
+    "nombre": "Lilligant",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/549.png",
+    "descripcion": "El aceite esencial que se extrae de su flor emana un aroma sublime, aunque su precio resulta desorbitado."
+  },
+  {
+    "id": 550,
+    "nombre": "Basculin",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
+    "descripcion": "Un alimento básico de la dieta de antaño. A los jóvenes se les daba Basculin de raya roja por su alto contenido en ácidos grasos."
+  },
+  {
+    "id": 551,
+    "nombre": "Sandile",
+    "tipos": [
+      "Tierra",
+      "Siniestro"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/551.png",
+    "descripcion": "Es pequeño, pero cuenta con un tren inferior fuerte. Se desplaza por el desierto abriéndose paso entre la arena, como si nadase."
+  },
+  {
+    "id": 552,
+    "nombre": "Krokorok",
+    "tipos": [
+      "Tierra",
+      "Siniestro"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/552.png",
+    "descripcion": "Tiene unos ojos especiales que le permiten ver en la oscuridad, pero suele permanecer inmóvil en las frías noches del desierto."
+  },
+  {
+    "id": 553,
+    "nombre": "Krookodile",
+    "tipos": [
+      "Tierra",
+      "Siniestro"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png",
+    "descripcion": "Es de naturaleza violenta, pero también tiene la paciencia necesaria para esperar a su presa oculto en la arena durante varios días."
+  },
+  {
+    "id": 554,
+    "nombre": "Darumaka",
+    "tipos": [
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png",
+    "descripcion": "Cuando duerme es imposible tumbarlo por más que lo zarandeen. Es muy popular como amuleto de la suerte."
+  },
+  {
+    "id": 555,
+    "nombre": "Darmanitan",
+    "tipos": [
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png",
+    "descripcion": "Su fuerza aumenta cuanto más se aviva su fuego interior, que puede alcanzar temperaturas superiores a los 1400 °C."
+  },
+  {
+    "id": 556,
+    "nombre": "Maractus",
+    "tipos": [
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/556.png",
+    "descripcion": "Una vez al año, esparce sus semillas, cuyo alto valor nutritivo las convierte en una inestimable fuente de alimento en el desierto."
+  },
+  {
+    "id": 557,
+    "nombre": "Dwebble",
+    "tipos": [
+      "Bicho",
+      "Roca"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png",
+    "descripcion": "Si no encuentra una piedra que sea idónea como morada, se instala en los orificios de algún Hippowdon."
+  },
+  {
+    "id": 558,
+    "nombre": "Crustle",
+    "tipos": [
+      "Bicho",
+      "Roca"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png",
+    "descripcion": "Su arma más potente son sus gruesas pinzas, tan duras que pueden abrir una brecha incluso en el Protector de Rhyperior."
+  },
+  {
+    "id": 559,
+    "nombre": "Scraggy",
+    "tipos": [
+      "Siniestro",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png",
+    "descripcion": "Su robusta piel le sirve de protección. Cuando ya no puede estirarse más, es señal de que va a evolucionar pronto."
+  },
+  {
+    "id": 560,
+    "nombre": "Scrafty",
+    "tipos": [
+      "Siniestro",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png",
+    "descripcion": "A pesar de su carácter agresivo, se muestra muy protector con sus allegados y su territorio."
+  },
+  {
+    "id": 561,
+    "nombre": "Sigilyph",
+    "tipos": [
+      "Psíquico",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/561.png",
+    "descripcion": "Explorando la zona desértica que sobrevuela, se han descubierto los vestigios de lo que parece ser una antigua ciudad."
+  },
+  {
+    "id": 562,
+    "nombre": "Yamask",
+    "tipos": [
+      "Fantasma"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+    "descripcion": "Surgió del alma de una persona que vivió en tiempos remotos. Merodea por las ruinas en busca de alguien que reconozca su rostro."
+  },
+  {
+    "id": 563,
+    "nombre": "Cofagrigus",
+    "tipos": [
+      "Fantasma"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png",
+    "descripcion": "Aparece representado en los muros de antiguas sepulturas como símbolo de riqueza de reyes de antaño."
+  },
+  {
+    "id": 564,
+    "nombre": "Tirtouga",
+    "tipos": [
+      "Agua",
+      "Roca"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/564.png",
+    "descripcion": "Se piensa que es el antepasado de numerosos Pokémon tortuga. Fue regenerado a partir de un fósil."
+  },
+  {
+    "id": 565,
+    "nombre": "Carracosta",
+    "tipos": [
+      "Agua",
+      "Roca"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
+    "descripcion": "Aunque se mueva con mayor lentitud sobre la superficie terrestre que en el agua, emerge a tierra en busca de presas."
+  },
+  {
+    "id": 566,
+    "nombre": "Archen",
+    "tipos": [
+      "Roca",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
+    "descripcion": "Se dice que es el antepasado de los Pokémon pájaro. Vivía en las copas de los árboles y se alimentaba de bayas y Pokémon insecto."
+  },
+  {
+    "id": 567,
+    "nombre": "Archeops",
+    "tipos": [
+      "Roca",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
+    "descripcion": "Si bien era capaz de volar, parece ser que se le daba mucho mejor cazar presas en tierra firme que en el aire."
+  },
+  {
+    "id": 568,
+    "nombre": "Trubbish",
+    "tipos": [
+      "Veneno"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png",
+    "descripcion": "Nació a partir de una rebosante bolsa de basura. Los gases nocivos que eructa son un manjar para los Weezing de Galar."
+  },
+  {
+    "id": 569,
+    "nombre": "Garbodor",
+    "tipos": [
+      "Veneno"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
+    "descripcion": "El veneno líquido que brota de su brazo derecho es tan nocivo que puede acabar con una criatura ya débil al menor contacto."
+  },
+  {
+    "id": 570,
+    "nombre": "Zorua",
+    "tipos": [
+      "Siniestro"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png",
+    "descripcion": "Suele transformarse en personas, sobre todo en niños, y se adentra en pueblos buscando comida."
+  },
+  {
+    "id": 571,
+    "nombre": "Zoroark",
+    "tipos": [
+      "Siniestro"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
+    "descripcion": "Los Entrenadores solitarios le piden a Zoroark que les muestre ilusiones con las que combatir la desazón de la soledad."
+  },
+  {
+    "id": 572,
+    "nombre": "Minccino",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png",
+    "descripcion": "Se saludan entre sí frotándose la cola. Cuanto más voluminosa es, más orgullosos se muestran."
+  },
+  {
+    "id": 573,
+    "nombre": "Cinccino",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png",
+    "descripcion": "Su pelaje está recubierto por una grasa especial que repele los ataques enemigos y por la que se llegan a pagar auténticas fortunas."
+  },
+  {
+    "id": 574,
+    "nombre": "Gothita",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png",
+    "descripcion": "A veces susurra aunque no haya nadie alrededor. Por eso se cree que tal vez hable con alguien o algo imperceptible para los demás."
+  },
+  {
+    "id": 575,
+    "nombre": "Gothorita",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png",
+    "descripcion": "Sus poderes psíquicos alcanzan su apogeo en las noches estrelladas, aunque su posible vínculo con el espacio está envuelto en misterio."
+  },
+  {
+    "id": 576,
+    "nombre": "Gothitelle",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
+    "descripcion": "Los malhechores a los que revela sus últimos momentos pierden la vida el mismo día."
+  },
+  {
+    "id": 577,
+    "nombre": "Solosis",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png",
+    "descripcion": "Se cree que la sustancia viscosa que lo envuelve le permite sobrevivir en el espacio exterior."
+  },
+  {
+    "id": 578,
+    "nombre": "Duosion",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+    "descripcion": "Las dos partes de su cerebro casi nunca piensan lo mismo, por lo que es imposible predecir sus intenciones."
+  },
+  {
+    "id": 579,
+    "nombre": "Reuniclus",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png",
+    "descripcion": "Al parecer, beber su líquido especial otorga un intelecto sin par, pero resulta muy venenoso, excepto para los propios Reuniclus."
+  },
+  {
+    "id": 580,
+    "nombre": "Ducklett",
+    "tipos": [
+      "Agua",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png",
+    "descripcion": "Nada a mayor velocidad de la que puede volar. Se sumerge en el agua para buscar musgo acuático, su comida favorita."
+  },
+  {
+    "id": 581,
+    "nombre": "Swanna",
+    "tipos": [
+      "Agua",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png",
+    "descripcion": "Comienzan a danzar al amanecer. El líder de la bandada se sitúa en el centro."
+  },
+  {
+    "id": 582,
+    "nombre": "Vanillite",
+    "tipos": [
+      "Hielo"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/582.png",
+    "descripcion": "Este Pokémon nació a partir de un carámbano. Exhala un vaho a -50 °C con el que congela el ambiente para adaptarlo a sus necesidades."
+  },
+  {
+    "id": 583,
+    "nombre": "Vanillish",
+    "tipos": [
+      "Hielo"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png",
+    "descripcion": "Congela a sus enemigos con un vaho a -100 °C, pero no llega a arrebatarles la vida debido a su carácter benévolo."
+  },
+  {
+    "id": 584,
+    "nombre": "Vanilluxe",
+    "tipos": [
+      "Hielo"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png",
+    "descripcion": "Su temperatura corporal ronda los -6 °C. Se dice que nace de la fusión de dos Vanillish."
+  },
+  {
+    "id": 585,
+    "nombre": "Deerling",
+    "tipos": [
+      "Normal",
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
+    "descripcion": "Durante los cambios de estación, su pelaje y olor cambian. Esto anuncia el comienzo de una estación."
+  },
+  {
+    "id": 586,
+    "nombre": "Sawsbuck",
+    "tipos": [
+      "Normal",
+      "Planta"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png",
+    "descripcion": "Migra con el cambio de estación, por lo que hay quien considera a Sawsbuck el heraldo de la primavera."
+  },
+  {
+    "id": 587,
+    "nombre": "Emolga",
+    "tipos": [
+      "Eléctrico",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png",
+    "descripcion": "Le encantan las bayas dulces. A veces almacena tanta comida en los carrillos que no puede volar bien."
+  },
+  {
+    "id": 588,
+    "nombre": "Karrablast",
+    "tipos": [
+      "Bicho"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png",
+    "descripcion": "Escupe un líquido corrosivo con el que disuelve el caparazón de los Shelmet para luego devorar el contenido."
+  },
+  {
+    "id": 589,
+    "nombre": "Escavalier",
+    "tipos": [
+      "Bicho",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+    "descripcion": "Ataca a los enemigos con sus lanzas. Aparece representado en pleno duelo contra un Sirfetch’d en un famoso cuadro."
+  },
+  {
+    "id": 590,
+    "nombre": "Foongus",
+    "tipos": [
+      "Planta",
+      "Veneno"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png",
+    "descripcion": "Las esporas que expulsa por las extremidades son altamente tóxicas, pero, si se secan bien, sirven como remedio estomacal."
+  },
+  {
+    "id": 591,
+    "nombre": "Amoonguss",
+    "tipos": [
+      "Planta",
+      "Veneno"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png",
+    "descripcion": "Por lo general no se mueve demasiado. Suele permanecer quieto al lado de Poké Balls que haya por el suelo."
+  },
+  {
+    "id": 592,
+    "nombre": "Frillish",
+    "tipos": [
+      "Agua",
+      "Fantasma"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
+    "descripcion": "Cuenta la leyenda que los Frillish son en realidad los habitantes de una antigua ciudad sumergida convertidos en Pokémon."
+  },
+  {
+    "id": 593,
+    "nombre": "Jellicent",
+    "tipos": [
+      "Agua",
+      "Fantasma"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
+    "descripcion": "Las noches de luna llena, bancos enteros de Jellicent emergen a la superficie y aguardan la llegada de alguna presa incauta."
+  },
+  {
+    "id": 594,
+    "nombre": "Alomomola",
+    "tipos": [
+      "Agua"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/594.png",
+    "descripcion": "Se cree que ayuda a los Pokémon heridos y debilitados de forma que los depredadores naturales de estos no le ataquen a él también."
+  },
+  {
+    "id": 595,
+    "nombre": "Joltik",
+    "tipos": [
+      "Bicho",
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/595.png",
+    "descripcion": "Se agarra a otros Pokémon para absorber su electricidad estática. Es muy común verlo aferrado a las posaderas de un Yamper."
+  },
+  {
+    "id": 596,
+    "nombre": "Galvantula",
+    "tipos": [
+      "Bicho",
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png",
+    "descripcion": "Teje una tela con hilo electrificado junto a los nidos de Pokémon pájaro para atrapar a los polluelos que aún no saben volar bien."
+  },
+  {
+    "id": 597,
+    "nombre": "Ferroseed",
+    "tipos": [
+      "Planta",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png",
+    "descripcion": "Prefiere las cuevas de paredes musgosas, ya que las enzimas contenidas en el musgo le permiten desarrollar unas púas grandes y robustas."
+  },
+  {
+    "id": 598,
+    "nombre": "Ferrothorn",
+    "tipos": [
+      "Planta",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/598.png",
+    "descripcion": "Sus púas son más duras que el acero. Se aferra y desplaza por paredes rocosas usando las que tiene en los tentáculos como ganchos."
+  },
+  {
+    "id": 599,
+    "nombre": "Klink",
+    "tipos": [
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/599.png",
+    "descripcion": "Se dice que en tiempos remotos los seres humanos se inspiraron en este Pokémon para inventar el mecanismo de engranaje."
+  },
+  {
+    "id": 600,
+    "nombre": "Klang",
+    "tipos": [
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/600.png",
+    "descripcion": "Muchas empresas de Galar usan su imagen en sus logotipos como símbolo de tecnología industrial."
+  },
+  {
+    "id": 601,
+    "nombre": "Klinklang",
+    "tipos": [
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png",
+    "descripcion": "Las tres ruedas dentadas giran a gran velocidad. El aro metálico dotado de púas no es materia viva."
+  },
+  {
+    "id": 602,
+    "nombre": "Tynamo",
+    "tipos": [
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/602.png",
+    "descripcion": "Apenas puede generar energía por sí mismo, pero un banco de Tynamo puede crear violentas descargas eléctricas."
+  },
+  {
+    "id": 603,
+    "nombre": "Eelektrik",
+    "tipos": [
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png",
+    "descripcion": "Pokémon de apetito voraz. En cuanto encuentra una presa, la paraliza con electricidad y la engulle."
+  },
+  {
+    "id": 604,
+    "nombre": "Eelektross",
+    "tipos": [
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png",
+    "descripcion": "Sale del mar con la fuerza de sus brazos y ataca a sus presas en la costa. Luego se las lleva de vuelta al mar."
+  },
+  {
+    "id": 605,
+    "nombre": "Elgyem",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/605.png",
+    "descripcion": "Fue descubierto hace aproximadamente 50 años. Posee un cerebro muy desarrollado que le otorga poderes psíquicos."
+  },
+  {
+    "id": 606,
+    "nombre": "Beheeyem",
+    "tipos": [
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png",
+    "descripcion": "Es capaz de manipular los recuerdos del rival. Se lo avista en ocasiones vagando por campos de trigo."
+  },
+  {
+    "id": 607,
+    "nombre": "Litwick",
+    "tipos": [
+      "Fantasma",
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png",
+    "descripcion": "Cuanto más joven sea la energía vital que ha absorbido, mayor tamaño tendrá la llama de la cabeza y más siniestro será su brillo."
+  },
+  {
+    "id": 608,
+    "nombre": "Lampent",
+    "tipos": [
+      "Fantasma",
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
+    "descripcion": "Se oculta en entornos urbanos haciéndose pasar por una lámpara corriente. Si se topa con alguien moribundo, lo sigue en silencio."
+  },
+  {
+    "id": 609,
+    "nombre": "Chandelure",
+    "tipos": [
+      "Fantasma",
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/609.png",
+    "descripcion": "Cuentan que, en las mansiones donde se usaba para la iluminación, los funerales se sucedían de forma incesante."
+  },
+  {
+    "id": 610,
+    "nombre": "Axew",
+    "tipos": [
+      "Dragón"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png",
+    "descripcion": "Juega con sus congéneres chocando sus enormes colmillos con la tranquilidad de saber que, si se le rompen, se regenerarán enseguida."
+  },
+  {
+    "id": 611,
+    "nombre": "Fraxure",
+    "tipos": [
+      "Dragón"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png",
+    "descripcion": "Su piel es dura como una coraza. Su técnica predilecta consiste en embestir al rival para hincarle los colmillos."
+  },
+  {
+    "id": 612,
+    "nombre": "Haxorus",
+    "tipos": [
+      "Dragón"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/612.png",
+    "descripcion": "Amable por naturaleza, infunde auténtico pavor al enfadarse. Su mayor baza son los colmillos, con los que puede cortar un armazón de acero."
+  },
+  {
+    "id": 613,
+    "nombre": "Cubchoo",
+    "tipos": [
+      "Hielo"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png",
+    "descripcion": "Antes de ejecutar un movimiento, se sorbe los mocos. El frío intenso de estos constituye la base de sus movimientos de tipo Hielo."
+  },
+  {
+    "id": 614,
+    "nombre": "Beartic",
+    "tipos": [
+      "Hielo"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
+    "descripcion": "Nada plácidamente en mares fríos. Cuando se cansa, congela el agua con su aliento y reposa sobre el hielo."
+  },
+  {
+    "id": 615,
+    "nombre": "Cryogonal",
+    "tipos": [
+      "Hielo"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png",
+    "descripcion": "Cuando aumenta su temperatura corporal, se convierte en vapor, por lo que es muy difícil de avistar durante el verano."
+  },
+  {
+    "id": 616,
+    "nombre": "Shelmet",
+    "tipos": [
+      "Bicho"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png",
+    "descripcion": "Debido a su peculiar constitución, reacciona ante la energía eléctrica. Por alguna misteriosa razón, evoluciona en presencia de Karrablast."
+  },
+  {
+    "id": 617,
+    "nombre": "Accelgor",
+    "tipos": [
+      "Bicho"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
+    "descripcion": "Tras deshacerse del caparazón, su agilidad ha aumentado. Las membranas que le recubren el cuerpo evitan que se deshidrate."
+  },
+  {
+    "id": 618,
+    "nombre": "Stunfisk",
+    "tipos": [
+      "Tierra",
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/618.png",
+    "descripcion": "Se desconoce la razón, pero esboza una leve sonrisa al liberar potentes descargas eléctricas a través de las zonas amarillentas de su cuerpo."
+  },
+  {
+    "id": 619,
+    "nombre": "Mienfoo",
+    "tipos": [
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png",
+    "descripcion": "Su apariencia menuda contrasta con su carácter poco afable. Abruma a los rivales que se acercan a él con gráciles oleadas de ataques sucesivos."
+  },
+  {
+    "id": 620,
+    "nombre": "Mienshao",
+    "tipos": [
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/620.png",
+    "descripcion": "Sus veloces patadas, que escapan al ojo humano, son capaces de reducir a escombros incluso rocas de gran tamaño."
+  },
+  {
+    "id": 621,
+    "nombre": "Druddigon",
+    "tipos": [
+      "Dragón"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png",
+    "descripcion": "Posee una personalidad despiadada y ladina. Se apropia de los túneles excavados por otros Pokémon y los habita."
+  },
+  {
+    "id": 622,
+    "nombre": "Golett",
+    "tipos": [
+      "Tierra",
+      "Fantasma"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/622.png",
+    "descripcion": "Fue creado a partir del barro para emplearlo como sirviente. Todavía acata las órdenes que le dio su amo hace milenios."
+  },
+  {
+    "id": 623,
+    "nombre": "Golurk",
+    "tipos": [
+      "Tierra",
+      "Fantasma"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png",
+    "descripcion": "Se dice que su cuerpo alberga un móvil perpetuo que genera energía, pero no se ha constatado la veracidad de tamaña afirmación."
+  },
+  {
+    "id": 624,
+    "nombre": "Pawniard",
+    "tipos": [
+      "Siniestro",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png",
+    "descripcion": "Forman grupos encabezados por un Bisharp. Se entrenan a diario soñando con llegar a liderar el grupo algún día."
+  },
+  {
+    "id": 625,
+    "nombre": "Bisharp",
+    "tipos": [
+      "Siniestro",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png",
+    "descripcion": "Libra encarnizados combates con los Fraxure por el control de los emplazamientos donde se hallan las piedras con las que afila sus cuchillas."
+  },
+  {
+    "id": 626,
+    "nombre": "Bouffalant",
+    "tipos": [
+      "Normal"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png",
+    "descripcion": "Forman manadas de unos veinte individuos. Se desconoce el motivo, pero los que traicionan la confianza del grupo pierden la melena."
+  },
+  {
+    "id": 627,
+    "nombre": "Rufflet",
+    "tipos": [
+      "Normal",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png",
+    "descripcion": "Es capaz de partir hasta la baya más dura gracias a la fuerza de sus extremidades. Belicoso por naturaleza, planta cara a cualquiera."
+  },
+  {
+    "id": 628,
+    "nombre": "Braviary",
+    "tipos": [
+      "Normal",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/628.png",
+    "descripcion": "Su carácter agresivo e irascible le ha hecho perder su puesto como transportista en Galar en favor de los Corviknight."
+  },
+  {
+    "id": 629,
+    "nombre": "Vullaby",
+    "tipos": [
+      "Siniestro",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png",
+    "descripcion": "Deja en el nido las calaveras que va descartando a medida que crece con celeridad para que las reutilicen futuras generaciones."
+  },
+  {
+    "id": 630,
+    "nombre": "Mandibuzz",
+    "tipos": [
+      "Siniestro",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/630.png",
+    "descripcion": "Se engalana con los huesos que va recogiendo. Al parecer, la elección no es casual, sino que obedece a los dictados de la moda."
+  },
+  {
+    "id": 631,
+    "nombre": "Heatmor",
+    "tipos": [
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/631.png",
+    "descripcion": "Usa llamas a modo de lengua para derretir el duro exoesqueleto de los Durant antes de devorarlos."
+  },
+  {
+    "id": 632,
+    "nombre": "Durant",
+    "tipos": [
+      "Bicho",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png",
+    "descripcion": "Con sus grandes mandíbulas puede destrozar incluso rocas. Lucha en grupo para proteger sus larvas del ataque de los Sandaconda."
+  },
+  {
+    "id": 633,
+    "nombre": "Deino",
+    "tipos": [
+      "Siniestro",
+      "Dragón"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/633.png",
+    "descripcion": "Al no poder ver, su forma de orientarse y percibir el entorno consiste en chocarse a diestro y siniestro, mordiendo todo lo que se encuentra."
+  },
+  {
+    "id": 634,
+    "nombre": "Zweilous",
+    "tipos": [
+      "Siniestro",
+      "Dragón"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/634.png",
+    "descripcion": "Las dos cabezas se disputan la comida con brutalidad. Por eso siempre está cubierto de heridas, aunque no haya combatido contra nadie."
+  },
+  {
+    "id": 635,
+    "nombre": "Hydreigon",
+    "tipos": [
+      "Siniestro",
+      "Dragón"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png",
+    "descripcion": "Sus tres cabezas se alternan para dar mordiscos y no cejarán en su ataque hasta que el rival haya caído redondo."
+  },
+  {
+    "id": 636,
+    "nombre": "Larvesta",
+    "tipos": [
+      "Bicho",
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png",
+    "descripcion": "Su cuerpo es cálido. Expulsa llamaradas por los cuernos con el fin de intimidar a sus enemigos y presas."
+  },
+  {
+    "id": 637,
+    "nombre": "Volcarona",
+    "tipos": [
+      "Bicho",
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png",
+    "descripcion": "Nace de una pupa envuelta en llamas. En algunas pinturas rupestres aparece representado como una deidad del fuego."
+  },
+  {
+    "id": 638,
+    "nombre": "Cobalion",
+    "tipos": [
+      "Acero",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png",
+    "descripcion": "Un líder nato. Incluso los Pokémon más agresivos se muestran dóciles en su presencia."
+  },
+  {
+    "id": 639,
+    "nombre": "Terrakion",
+    "tipos": [
+      "Roca",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png",
+    "descripcion": "Las leyendas de Teselia narran la lucha que libró contra los humanos para proteger a los Pokémon."
+  },
+  {
+    "id": 640,
+    "nombre": "Virizion",
+    "tipos": [
+      "Planta",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png",
+    "descripcion": "Confunde a los enemigos con sus movimientos relampagueantes y luego los rebana sin piedad con sus afilados cuernos."
+  },
+  {
+    "id": 641,
+    "nombre": "Tornadus",
+    "tipos": [
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png",
+    "descripcion": "La energía que desprende de su cola genera violentas tempestades capaces de echar abajo casas."
+  },
+  {
+    "id": 642,
+    "nombre": "Thundurus",
+    "tipos": [
+      "Eléctrico",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png",
+    "descripcion": "Su gusto por surcar el cielo lanzando rayos y provocando incendios forestales le ha granjeado pocas simpatías."
+  },
+  {
+    "id": 643,
+    "nombre": "Reshiram",
+    "tipos": [
+      "Dragón",
+      "Fuego"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png",
+    "descripcion": "Cuenta la leyenda que sus llamas reducirán a cenizas todo país cuyas gentes desprecien la verdad y estén mancilladas por la codicia."
+  },
+  {
+    "id": 644,
+    "nombre": "Zekrom",
+    "tipos": [
+      "Dragón",
+      "Eléctrico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png",
+    "descripcion": "Según las leyendas, la furia de sus rayos fulminará todo país cuyas gentes hayan perdido el sentido de la justicia."
+  },
+  {
+    "id": 645,
+    "nombre": "Landorus",
+    "tipos": [
+      "Tierra",
+      "Volador"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
+    "descripcion": "Utiliza energía que obtiene del viento y del relámpago para nutrir el suelo y generar abundantes cosechas."
+  },
+  {
+    "id": 646,
+    "nombre": "Kyurem",
+    "tipos": [
+      "Dragón",
+      "Hielo"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/646.png",
+    "descripcion": "Mantiene su cuerpo congelado con la intensa energía gélida que él mismo produce para estabilizar su estructura celular."
+  },
+  {
+    "id": 647,
+    "nombre": "Keldeo",
+    "tipos": [
+      "Agua",
+      "Lucha"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/647.png",
+    "descripcion": "A base de superar encarnizados combates, su cuerno se fortalece y, entonces, despierta su verdadero poder."
+  },
+  {
+    "id": 648,
+    "nombre": "Meloetta",
+    "tipos": [
+      "Normal",
+      "Psíquico"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png",
+    "descripcion": "Controla los sentimientos de los que escuchan las melodías que emite con su singular vocalización."
+  },
+  {
+    "id": 649,
+    "nombre": "Genesect",
+    "tipos": [
+      "Bicho",
+      "Acero"
+    ],
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
+    "descripcion": "Un Pokémon de hace 300 millones de años y alterado por el Equipo Plasma, quienes le han equipado con un cañón en el lomo."
+  }
+]
