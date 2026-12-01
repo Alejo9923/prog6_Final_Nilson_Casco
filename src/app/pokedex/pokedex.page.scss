@@ -62,3 +62,14 @@ ion-chip {
   line-height: 1.5;
   text-align: left;
 }
+
+/* Listas desplegables de filtro por tipo, bajo el buscador. */
+.filtros {
+  display: flex;
+  gap: 8px;
+  padding: 4px 8px 8px;
+
+  ion-select {
+    flex: 1;
+  }
+}

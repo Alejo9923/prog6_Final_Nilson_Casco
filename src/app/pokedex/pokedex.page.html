@@ -2,6 +2,41 @@
   <ion-toolbar>
     <ion-title>Pokedex</ion-title>
   </ion-toolbar>
+  <ion-toolbar>
+    <ion-searchbar
+      placeholder="Buscar pokémon"
+      [debounce]="200"
+      (ionInput)="alBuscar($event)"
+    ></ion-searchbar>
+  </ion-toolbar>
+  <ion-toolbar>
+    <div class="filtros">
+      <ion-select
+        label="Tipo 1"
+        labelPlacement="floating"
+        fill="outline"
+        interface="popover"
+        (ionChange)="alCambiarTipoA($event)"
+      >
+        <ion-select-option value="">Todos</ion-select-option>
+        @for (tipo of tiposDisponibles; track tipo) {
+          <ion-select-option [value]="tipo">{{ tipo }}</ion-select-option>
+        }
+      </ion-select>
+      <ion-select
+        label="Tipo 2"
+        labelPlacement="floating"
+        fill="outline"
+        interface="popover"
+        (ionChange)="alCambiarTipoB($event)"
+      >
+        <ion-select-option value="">Todos</ion-select-option>
+        @for (tipo of tiposDisponibles; track tipo) {
+          <ion-select-option [value]="tipo">{{ tipo }}</ion-select-option>
+        }
+      </ion-select>
+    </div>
+  </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
@@ -16,9 +51,14 @@
       <ion-button (click)="cargarPokemon()">Reintentar</ion-button>
     </div>
   } @else {
+    @if (pokemonFiltrados().length === 0) {
+      <div class="estado">
+        <p>No hay pokémon que coincidan con la búsqueda.</p>
+      </div>
+    }
     <ion-grid>
       <ion-row>
-        @for (p of pokemon(); track p.id) {
+        @for (p of pokemonFiltrados(); track p.id) {
           <ion-col size="6" size-md="4" size-lg="3">
             <ion-card button (click)="abrirDetalle(p)">
               <ion-card-content>
