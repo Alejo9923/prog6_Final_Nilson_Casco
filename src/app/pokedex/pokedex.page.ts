@@ -1,5 +1,4 @@
-import { colorDelTipo } from '../utils/tipos';
-import { Component, OnInit, signal } from '@angular/core';
+import { Component, OnInit, computed, signal } from '@angular/core';
 import {
   IonHeader,
   IonToolbar,
@@ -10,11 +9,16 @@ import {
   IonGrid, IonRow, IonCol,
   IonCard, IonCardContent,
   IonChip,
-  IonModal, IonButtons
+  IonModal, IonButtons,
+  IonSearchbar,
+  IonSelect,
+  IonSelectOption,
 } from '@ionic/angular';
 
 import { Pokemon } from '../models/pokemon.model';
 import { PokedexService } from '../services/pokedex.service';
+import { normalizar } from '../utils/texto';
+import { COLORES_TIPO, colorDelTipo } from '../utils/tipos';
 
 /**
  * Pantalla principal: muestra el listado de pokémon de la 5ª generación.
@@ -34,6 +38,7 @@ import { PokedexService } from '../services/pokedex.service';
     IonCard, IonCardContent,
     IonChip,
     IonModal, IonButtons,
+    IonSearchbar, IonSelect, IonSelectOption,
   ],
 })
 export class PokedexPage implements OnInit {
@@ -55,6 +60,29 @@ export class PokedexPage implements OnInit {
   /** Controla si el modal está abierto. Es independiente de `seleccionado`
    *  para que el contenido no desaparezca durante la animación de cierre. */
   detalleAbierto = signal(false);
+
+  /** Texto escrito en el buscador. */
+  busqueda = signal('');
+  /** Tipos elegidos en las listas desplegables ('' = sin filtrar). */
+  tipoA = signal('');
+  tipoB = signal('');
+
+  /** Tipos disponibles para filtrar, en orden alfabético. */
+  tiposDisponibles = Object.keys(COLORES_TIPO).sort((a, b) => a.localeCompare(b, 'es'));
+
+  /**
+   * Pokémon que cumplen la búsqueda por nombre y los tipos elegidos.
+   * Se recalcula solo cuando cambia alguno de los datos que usa.
+   */
+  pokemonFiltrados = computed(() => {
+    const texto = normalizar(this.busqueda());
+    const tipos = [this.tipoA(), this.tipoB()].filter((tipo) => tipo !== '');
+
+    return this.pokemon().filter(
+      (p) => normalizar(p.nombre).includes(texto) && tipos.every((tipo) => p.tipos.includes(tipo)),
+    );
+  });
+
 
   constructor(private pokedexService: PokedexService) {}
 
@@ -93,5 +121,25 @@ export class PokedexPage implements OnInit {
   /** Cierra el modal de detalle. */
   cerrarDetalle(): void {
     this.detalleAbierto.set(false);
+  }
+
+  /** Actualiza el texto de búsqueda a partir del evento del buscador. */
+  alBuscar(evento: Event): void {
+    this.busqueda.set(this.valorDelEvento(evento));
+  }
+
+  /** Actualiza el primer tipo elegido. */
+  alCambiarTipoA(evento: Event): void {
+    this.tipoA.set(this.valorDelEvento(evento));
+  }
+
+  /** Actualiza el segundo tipo elegido. */
+  alCambiarTipoB(evento: Event): void {
+    this.tipoB.set(this.valorDelEvento(evento));
+  }
+
+  /** Extrae el valor de los eventos personalizados de Ionic. */
+  private valorDelEvento(evento: Event): string {
+    return (evento as CustomEvent).detail.value ?? '';
   }
 }
