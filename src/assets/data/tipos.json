@@ -1,0 +1,212 @@
+[
+  {
+    "tipo": "Acero",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Agua": 0.5,
+      "Eléctrico": 0.5,
+      "Fuego": 0.5,
+      "Hada": 2,
+      "Hielo": 2,
+      "Roca": 2
+    }
+  },
+  {
+    "tipo": "Agua",
+    "multiplicadores": {
+      "Agua": 0.5,
+      "Dragón": 0.5,
+      "Fuego": 2,
+      "Planta": 0.5,
+      "Roca": 2,
+      "Tierra": 2
+    }
+  },
+  {
+    "tipo": "Bicho",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Fantasma": 0.5,
+      "Fuego": 0.5,
+      "Hada": 0.5,
+      "Lucha": 0.5,
+      "Planta": 2,
+      "Psíquico": 2,
+      "Siniestro": 2,
+      "Veneno": 0.5,
+      "Volador": 0.5
+    }
+  },
+  {
+    "tipo": "Dragón",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Dragón": 2,
+      "Hada": 0
+    }
+  },
+  {
+    "tipo": "Eléctrico",
+    "multiplicadores": {
+      "Agua": 2,
+      "Dragón": 0.5,
+      "Eléctrico": 0.5,
+      "Planta": 0.5,
+      "Tierra": 0,
+      "Volador": 2
+    }
+  },
+  {
+    "tipo": "Fantasma",
+    "multiplicadores": {
+      "Fantasma": 2,
+      "Normal": 0,
+      "Psíquico": 2,
+      "Siniestro": 0.5
+    }
+  },
+  {
+    "tipo": "Fuego",
+    "multiplicadores": {
+      "Acero": 2,
+      "Agua": 0.5,
+      "Bicho": 2,
+      "Dragón": 0.5,
+      "Fuego": 0.5,
+      "Hielo": 2,
+      "Planta": 2,
+      "Roca": 0.5
+    }
+  },
+  {
+    "tipo": "Hada",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Dragón": 2,
+      "Fuego": 0.5,
+      "Lucha": 2,
+      "Siniestro": 2,
+      "Veneno": 0.5
+    }
+  },
+  {
+    "tipo": "Hielo",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Agua": 0.5,
+      "Dragón": 2,
+      "Fuego": 0.5,
+      "Hielo": 0.5,
+      "Planta": 2,
+      "Tierra": 2,
+      "Volador": 2
+    }
+  },
+  {
+    "tipo": "Lucha",
+    "multiplicadores": {
+      "Acero": 2,
+      "Bicho": 0.5,
+      "Fantasma": 0,
+      "Hada": 0.5,
+      "Hielo": 2,
+      "Normal": 2,
+      "Psíquico": 0.5,
+      "Roca": 2,
+      "Siniestro": 2,
+      "Veneno": 0.5,
+      "Volador": 0.5
+    }
+  },
+  {
+    "tipo": "Normal",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Fantasma": 0,
+      "Roca": 0.5
+    }
+  },
+  {
+    "tipo": "Planta",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Agua": 2,
+      "Bicho": 0.5,
+      "Dragón": 0.5,
+      "Fuego": 0.5,
+      "Planta": 0.5,
+      "Roca": 2,
+      "Tierra": 2,
+      "Veneno": 0.5,
+      "Volador": 0.5
+    }
+  },
+  {
+    "tipo": "Psíquico",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Lucha": 2,
+      "Psíquico": 0.5,
+      "Siniestro": 0,
+      "Veneno": 2
+    }
+  },
+  {
+    "tipo": "Roca",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Bicho": 2,
+      "Fuego": 2,
+      "Hielo": 2,
+      "Lucha": 0.5,
+      "Tierra": 0.5,
+      "Volador": 2
+    }
+  },
+  {
+    "tipo": "Siniestro",
+    "multiplicadores": {
+      "Fantasma": 2,
+      "Hada": 0.5,
+      "Lucha": 0.5,
+      "Psíquico": 2,
+      "Siniestro": 0.5
+    }
+  },
+  {
+    "tipo": "Tierra",
+    "multiplicadores": {
+      "Acero": 2,
+      "Bicho": 0.5,
+      "Eléctrico": 2,
+      "Fuego": 2,
+      "Planta": 0.5,
+      "Roca": 2,
+      "Veneno": 2,
+      "Volador": 0
+    }
+  },
+  {
+    "tipo": "Veneno",
+    "multiplicadores": {
+      "Acero": 0,
+      "Fantasma": 0.5,
+      "Hada": 2,
+      "Planta": 2,
+      "Roca": 0.5,
+      "Tierra": 0.5,
+      "Veneno": 0.5
+    }
+  },
+  {
+    "tipo": "Volador",
+    "multiplicadores": {
+      "Acero": 0.5,
+      "Bicho": 2,
+      "Eléctrico": 0.5,
+      "Lucha": 2,
+      "Planta": 2,
+      "Roca": 0.5
+    }
+  }
+]
