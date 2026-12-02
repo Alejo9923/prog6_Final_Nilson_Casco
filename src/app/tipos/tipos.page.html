@@ -2,20 +2,30 @@
   <ion-toolbar>
     <ion-title>Tipos</ion-title>
   </ion-toolbar>
+  <ion-toolbar>
+    <ion-segment [value]="vista()" (ionChange)="alCambiarVista($event)">
+      <ion-segment-button value="tipos">
+        <ion-label>Tipos</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="equipo">
+        <ion-label>Mi equipo</ion-label>
+      </ion-segment-button>
+    </ion-segment>
+  </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
   @if (cargando()) {
     <div class="estado">
       <ion-spinner name="crescent"></ion-spinner>
-      <p>Cargando tipos...</p>
+      <p>Cargando datos...</p>
     </div>
   } @else if (hayError()) {
     <div class="estado">
       <p>No se pudieron cargar los datos.</p>
-      <ion-button (click)="cargarTipos()">Reintentar</ion-button>
+      <ion-button (click)="cargarDatos()">Reintentar</ion-button>
     </div>
-  } @else {
+  } @else if (vista() === 'tipos') {
     <section class="seccion">
       <h2>Tipo del pokémon que defiende</h2>
       <p class="ayuda">Elige uno o dos tipos.</p>
@@ -48,5 +58,63 @@
     } @else {
       <p class="ayuda centrado">Selecciona un tipo para ver sus debilidades y resistencias.</p>
     }
+  } @else if (miEquipo().length === 0) {
+    <p class="ayuda centrado">Todavía no armaste tu equipo. Agrega pokémon en la pestaña Equipo.</p>
+  } @else {
+    <section class="seccion">
+      <h2>Resumen del equipo</h2>
+
+      <h3>Debilidades sin compensar</h3>
+      <div class="grupo">
+        @for (tipo of debilidades(); track tipo) {
+          <ion-chip [style.--background]="colorTipo(tipo)">{{ tipo }}</ion-chip>
+        } @empty {
+          <p class="ayuda">Ninguna.</p>
+        }
+      </div>
+
+      <h3>Tipos sin cobertura</h3>
+      <div class="grupo">
+        @for (tipo of sinCobertura(); track tipo) {
+          <ion-chip [style.--background]="colorTipo(tipo)">{{ tipo }}</ion-chip>
+        } @empty {
+          <p class="ayuda">Ninguno.</p>
+        }
+      </div>
+    </section>
+
+        <section class="seccion">
+      <h2>Defensa y cobertura</h2>
+      <p class="ayuda">
+        Defensa: en rojo, pokémon débiles a ese tipo; en azul, los que lo resisten o son
+        inmunes. Cobertura: en azul, pokémon con un tipo propio súper efectivo contra ese tipo.
+      </p>
+      <div class="tabla">
+        <div class="fila encabezado">
+          <span></span>
+          <span>Defensa</span>
+          <span>Cobertura</span>
+        </div>
+        @for (fila of analisis(); track fila.tipo) {
+          <div class="fila">
+            <ion-chip [style.--background]="colorTipo(fila.tipo)">{{ fila.tipo }}</ion-chip>
+            <div class="marcas">
+              @for (marca of fila.defensa; track $index) {
+                <span
+                  class="marca"
+                  [class.roja]="marca === 'roja'"
+                  [class.azul]="marca === 'azul'"
+                ></span>
+              }
+            </div>
+            <div class="marcas">
+              @for (marca of fila.cobertura; track $index) {
+                <span class="marca" [class.azul]="marca === 'azul'"></span>
+              }
+            </div>
+          </div>
+        }
+      </div>
+    </section>
   }
 </ion-content>
