@@ -1,15 +1,52 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title> Tipos </ion-title>
+    <ion-title>Tipos</ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tipos</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  @if (cargando()) {
+    <div class="estado">
+      <ion-spinner name="crescent"></ion-spinner>
+      <p>Cargando tipos...</p>
+    </div>
+  } @else if (hayError()) {
+    <div class="estado">
+      <p>No se pudieron cargar los datos.</p>
+      <ion-button (click)="cargarTipos()">Reintentar</ion-button>
+    </div>
+  } @else {
+    <section class="seccion">
+      <h2>Tipo del pokémon que defiende</h2>
+      <p class="ayuda">Elige uno o dos tipos.</p>
+      <div class="selector">
+        @for (tipo of nombresTipos(); track tipo) {
+          <ion-chip
+            class="tipo"
+            [class.activo]="seleccion().includes(tipo)"
+            [style.--background]="colorTipo(tipo)"
+            (click)="alternarTipo(tipo)"
+          >
+            {{ tipo }}
+          </ion-chip>
+        }
+      </div>
+    </section>
 
-  <app-explore-container name="Tipos"></app-explore-container>
+    @if (seleccion().length > 0) {
+      <section class="seccion">
+        <h2>Daño que recibe {{ seleccion().join(' / ') }}</h2>
+        @for (grupo of grupos(); track grupo.valor) {
+          <h3>{{ grupo.etiqueta }}</h3>
+          <div class="grupo">
+            @for (tipo of grupo.tipos; track tipo) {
+              <ion-chip [style.--background]="colorTipo(tipo)">{{ tipo }}</ion-chip>
+            }
+          </div>
+        }
+      </section>
+    } @else {
+      <p class="ayuda centrado">Selecciona un tipo para ver sus debilidades y resistencias.</p>
+    }
+  }
 </ion-content>
