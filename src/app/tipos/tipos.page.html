@@ -8,12 +8,12 @@
   @if (cargando()) {
     <div class="estado">
       <ion-spinner name="crescent"></ion-spinner>
-      <p>Cargando tipos...</p>
+      <p>Cargando datos...</p>
     </div>
   } @else if (hayError()) {
     <div class="estado">
       <p>No se pudieron cargar los datos.</p>
-      <ion-button (click)="cargarTipos()">Reintentar</ion-button>
+      <ion-button (click)="cargarDatos()">Reintentar</ion-button>
     </div>
   } @else {
     <section class="seccion">
