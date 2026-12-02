@@ -31,6 +31,14 @@ Las rutas de ambos archivos se configuran en `src/environments/environment.ts`.
 - [Capacitor 8](https://capacitorjs.com/) para compilar la app en Android o iOS
 - Vitest para pruebas unitarias y Playwright para pruebas e2e
 
+## Descargar la APK
+
+Para instalar la app en un teléfono Android, escanear el código QR o abrir el [enlace de descarga](https://drive.google.com/file/d/1TIhpU12dKNxLK5rVonDUXSnbzeoo-0z-/view?usp=drive_link):
+
+<img src="docs/capturas/qr-apk.png" alt="Código QR para descargar la APK" width="200">
+
+Al ser una APK fuera de Google Play, puede que Android pida permitir la instalación de apps de origen desconocido.
+
 ## Cómo ejecutarlo
 
 ### Requisitos
