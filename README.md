@@ -8,7 +8,9 @@ La app se organiza en tres pestañas:
 
 - **Pokedex**: lista de los 156 pokémon de Teselia en tarjetas, con buscador por nombre y filtro por uno o dos tipos. Al tocar una tarjeta se abre el detalle con la imagen, el número, los tipos y la descripción.
 - **Equipo**: seis espacios para armar el equipo. En cada espacio se puede elegir un pokémon, ponerle un mote, cambiarlo o quitarlo. El equipo se guarda en el almacenamiento local del dispositivo, así que se conserva al cerrar la app.
-- **Tipos**: se eligen uno o dos tipos defensores y la app muestra cuánto daño reciben de cada tipo atacante (×4, ×2, ×1, ×0.5, ×0.25 o inmune).
+- **Tipos**: tiene dos vistas:
+  - **Tipos**: se eligen uno o dos tipos defensores y la app muestra cuánto daño reciben de cada tipo atacante (×4, ×2, ×1, ×0.5, ×0.25 o inmune).
+  - **Mi equipo**: analiza el equipo guardado: sus debilidades sin compensar, los tipos que no puede golpear con ventaja y una tabla de defensa y cobertura por cada tipo.
 
 ## Fuente de datos
 
@@ -105,6 +107,20 @@ En la pestaña **Tipos** se eligen uno o dos tipos y la app muestra cuánto dañ
 
 ![Pantalla Tipos](docs/capturas/08-tipos.png)
 
+### 4. Analizar el equipo
+
+En la misma pestaña **Tipos**, la vista **Mi equipo** analiza el equipo armado en la pestaña **Equipo**. Arriba se muestra un resumen:
+
+- **Debilidades sin compensar**: tipos atacantes frente a los que el equipo tiene más integrantes débiles que integrantes que los resisten o son inmunes.
+- **Tipos sin cobertura**: tipos defensores contra los que ningún integrante tiene un tipo propio súper efectivo.
+
+Debajo, la tabla **Defensa y cobertura** muestra, para cada tipo, una marca por integrante del equipo:
+
+- **Defensa**: en rojo, los pokémon débiles a ese tipo; en azul, los que lo resisten o son inmunes.
+- **Cobertura**: en azul, los pokémon con un tipo propio súper efectivo contra ese tipo.
+
+![Análisis del equipo](docs/capturas/09-analisis-equipo.png)
+
 ## Estructura del proyecto
 
 ```
@@ -113,7 +129,7 @@ src/
 │   ├── tabs/       # Barra de pestañas y rutas
 │   ├── pokedex/    # Pantalla Pokedex
 │   ├── equipo/     # Pantalla Equipo
-│   ├── tipos/      # Pantalla Tipos
+│   ├── tipos/      # Pantalla Tipos (efectividad y análisis del equipo)
 │   ├── models/     # Interfaces de los datos (Pokemon, Tipo, MiembroEquipo)
 │   ├── services/   # Lectura de los JSON y guardado del equipo
 │   └── utils/      # Colores por tipo, cálculo de efectividad y normalización de texto
