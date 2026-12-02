@@ -83,12 +83,18 @@
       </div>
     </section>
 
-    <section class="seccion">
-      <h2>Defensa del equipo</h2>
+        <section class="seccion">
+      <h2>Defensa y cobertura</h2>
       <p class="ayuda">
-        Rojo: pokémon débiles a ese tipo. Azul: pokémon que lo resisten o son inmunes.
+        Defensa: en rojo, pokémon débiles a ese tipo; en azul, los que lo resisten o son
+        inmunes. Cobertura: en azul, pokémon con un tipo propio súper efectivo contra ese tipo.
       </p>
       <div class="tabla">
+        <div class="fila encabezado">
+          <span></span>
+          <span>Defensa</span>
+          <span>Cobertura</span>
+        </div>
         @for (fila of analisis(); track fila.tipo) {
           <div class="fila">
             <ion-chip [style.--background]="colorTipo(fila.tipo)">{{ fila.tipo }}</ion-chip>
@@ -101,20 +107,6 @@
                 ></span>
               }
             </div>
-          </div>
-        }
-      </div>
-    </section>
-
-    <section class="seccion">
-      <h2>Cobertura del equipo</h2>
-      <p class="ayuda">
-        Azul: pokémon con un tipo propio que le hace daño súper efectivo a ese tipo.
-      </p>
-      <div class="tabla">
-        @for (fila of analisis(); track fila.tipo) {
-          <div class="fila">
-            <ion-chip [style.--background]="colorTipo(fila.tipo)">{{ fila.tipo }}</ion-chip>
             <div class="marcas">
               @for (marca of fila.cobertura; track $index) {
                 <span class="marca" [class.azul]="marca === 'azul'"></span>
