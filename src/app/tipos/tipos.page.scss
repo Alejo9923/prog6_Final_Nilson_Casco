@@ -62,3 +62,41 @@ ion-chip {
     outline: 2px solid #fff;
   }
 }
+
+/* Tabla de análisis del equipo: una fila por tipo. */
+.tabla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 2px 16px;
+}
+
+.fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fila ion-chip {
+  margin-left: 0;
+}
+
+/* Marcas del equipo: una por integrante. */
+.marcas {
+  display: flex;
+  gap: 3px;
+}
+
+.marca {
+  width: 10px;
+  height: 22px;
+  border-radius: 2px;
+  background: rgba(128, 128, 128, 0.25);
+
+  &.roja {
+    background: #e5533d;
+  }
+
+  &.azul {
+    background: #4a9fd8;
+  }
+}
