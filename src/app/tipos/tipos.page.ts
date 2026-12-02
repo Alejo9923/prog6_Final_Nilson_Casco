@@ -4,6 +4,9 @@ import {
   IonChip,
   IonContent,
   IonHeader,
+  IonLabel,
+  IonSegment,
+  IonSegmentButton,
   IonSpinner,
   IonTitle,
   IonToolbar,
@@ -57,14 +60,25 @@ function crearMarcas(rojas: number, azules: number): Marca[] {
 }
 
 /**
- * Pantalla de tipos: permite elegir uno o dos tipos defensores y muestra
- * cuánto daño recibe de cada tipo atacante.
+ * Pantalla de tipos: permite consultar la efectividad de los tipos y
+ * analizar la defensa y la cobertura del equipo del usuario.
  */
 @Component({
   selector: 'app-tipos',
   templateUrl: 'tipos.page.html',
   styleUrls: ['tipos.page.scss'],
-  imports: [IonButton, IonChip, IonContent, IonHeader, IonSpinner, IonTitle, IonToolbar],
+  imports: [
+    IonButton,
+    IonChip,
+    IonContent,
+    IonHeader,
+    IonLabel,
+    IonSegment,
+    IonSegmentButton,
+    IonSpinner,
+    IonTitle,
+    IonToolbar,
+  ],
 })
 export class TiposPage implements OnInit {
   /** Efectividades de todos los tipos, cargadas desde el JSON. */
@@ -78,6 +92,9 @@ export class TiposPage implements OnInit {
 
   /** Indica si la carga de datos falló. */
   hayError = signal(false);
+
+  /** Vista activa de la pantalla. */
+  vista = signal<'tipos' | 'equipo'>('tipos');
 
   /** Tipos defensores elegidos por el usuario (máximo dos). */
   seleccion = signal<string[]>([]);
@@ -194,6 +211,14 @@ export class TiposPage implements OnInit {
   /** Color de fondo del chip de un tipo (se usa desde la plantilla). */
   colorTipo(tipo: string): string {
     return colorDelTipo(tipo);
+  }
+
+  /** Cambia entre la vista de tipos y la del equipo. */
+  alCambiarVista(evento: Event): void {
+    const valor = (evento as CustomEvent).detail.value;
+    if (valor === 'tipos' || valor === 'equipo') {
+      this.vista.set(valor);
+    }
   }
 
   /**
