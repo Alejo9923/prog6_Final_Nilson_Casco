@@ -1,15 +1,86 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title> Equipo </ion-title>
+    <ion-title>Equipo</ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Equipo</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  @if (cargando()) {
+    <div class="estado">
+      <ion-spinner name="crescent"></ion-spinner>
+      <p>Cargando pokémon...</p>
+    </div>
+  } @else if (hayError()) {
+    <div class="estado">
+      <p>No se pudieron cargar los datos.</p>
+      <ion-button (click)="cargarPokemon()">Reintentar</ion-button>
+    </div>
+  } @else {
+    <div class="equipo">
+      @for (integrante of integrantes(); track $index) {
+        <ion-card
+          button
+          class="panel"
+          [class.libre]="!integrante"
+          [style.--acento]="integrante ? colorTipo(integrante.pokemon.tipos[0]) : null"
+          (click)="alPulsarEspacio($index)"
+        >
+          <ion-card-content class="espacio">
+            @if (integrante; as i) {
+              <img class="sprite" [src]="i.pokemon.sprite" [alt]="i.pokemon.nombre" />
+              <div class="datos">
+                <h2>{{ i.miembro.mote || i.pokemon.nombre }}</h2>
+                @if (i.miembro.mote) {
+                  <span class="especie">{{ i.pokemon.nombre }}</span>
+                }
+                <div class="tipos">
+                  @for (tipo of i.pokemon.tipos; track tipo) {
+                    <ion-chip [style.--background]="colorTipo(tipo)">{{ tipo }}</ion-chip>
+                  }
+                </div>
+              </div>
+            } @else {
+              <p class="vacio">Espacio {{ $index + 1 }} vacío. Toca para agregar un pokémon.</p>
+            }
+          </ion-card-content>
+        </ion-card>
+      }
+    </div>
+  }
 
-  <app-explore-container name="Equipo"></app-explore-container>
+  <!-- Selector de pokémon para el espacio elegido. Un único modal para toda la pantalla. -->
+  <ion-modal [isOpen]="selectorAbierto()" (didDismiss)="cerrarSelector()">
+    <ng-template>
+      <ion-header>
+        <ion-toolbar>
+          <ion-title>Elegir pokémon</ion-title>
+          <ion-buttons slot="end">
+            <ion-button (click)="cerrarSelector()">Cerrar</ion-button>
+          </ion-buttons>
+        </ion-toolbar>
+        <ion-toolbar>
+          <ion-searchbar
+            placeholder="Buscar pokémon"
+            [debounce]="200"
+            (ionInput)="alBuscar($event)"
+          ></ion-searchbar>
+        </ion-toolbar>
+      </ion-header>
+      <ion-content>
+        <ion-list>
+          @for (p of resultados(); track p.id) {
+            <ion-item button (click)="elegir(p)">
+              <ion-avatar slot="start">
+                <img [src]="p.sprite" [alt]="p.nombre" />
+              </ion-avatar>
+              <ion-label>
+                <h3>{{ p.nombre }}</h3>
+                <p>N.º {{ p.id }} · {{ p.tipos.join(' / ') }}</p>
+              </ion-label>
+            </ion-item>
+          }
+        </ion-list>
+      </ion-content>
+    </ng-template>
+  </ion-modal>
 </ion-content>
