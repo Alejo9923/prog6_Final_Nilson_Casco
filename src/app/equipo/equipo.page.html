@@ -16,28 +16,36 @@
       <ion-button (click)="cargarPokemon()">Reintentar</ion-button>
     </div>
   } @else {
-    @for (integrante of integrantes(); track $index) {
-      <ion-card button [class.libre]="!integrante" (click)="alPulsarEspacio($index)">
-        <ion-card-content class="espacio">
-          @if (integrante; as i) {
-            <img class="sprite" [src]="i.pokemon.sprite" [alt]="i.pokemon.nombre" />
-            <div class="datos">
-              <h2>{{ i.miembro.mote || i.pokemon.nombre }}</h2>
-              @if (i.miembro.mote) {
-                <span class="especie">{{ i.pokemon.nombre }}</span>
-              }
-              <div class="tipos">
-                @for (tipo of i.pokemon.tipos; track tipo) {
-                  <ion-chip [style.--background]="colorTipo(tipo)">{{ tipo }}</ion-chip>
+    <div class="equipo">
+      @for (integrante of integrantes(); track $index) {
+        <ion-card
+          button
+          class="panel"
+          [class.libre]="!integrante"
+          [style.--acento]="integrante ? colorTipo(integrante.pokemon.tipos[0]) : null"
+          (click)="alPulsarEspacio($index)"
+        >
+          <ion-card-content class="espacio">
+            @if (integrante; as i) {
+              <img class="sprite" [src]="i.pokemon.sprite" [alt]="i.pokemon.nombre" />
+              <div class="datos">
+                <h2>{{ i.miembro.mote || i.pokemon.nombre }}</h2>
+                @if (i.miembro.mote) {
+                  <span class="especie">{{ i.pokemon.nombre }}</span>
                 }
+                <div class="tipos">
+                  @for (tipo of i.pokemon.tipos; track tipo) {
+                    <ion-chip [style.--background]="colorTipo(tipo)">{{ tipo }}</ion-chip>
+                  }
+                </div>
               </div>
-            </div>
-          } @else {
-            <p class="vacio">Espacio {{ $index + 1 }} vacío. Toca para agregar un pokémon.</p>
-          }
-        </ion-card-content>
-      </ion-card>
-    }
+            } @else {
+              <p class="vacio">Espacio {{ $index + 1 }} vacío. Toca para agregar un pokémon.</p>
+            }
+          </ion-card-content>
+        </ion-card>
+      }
+    </div>
   }
 
   <!-- Selector de pokémon para el espacio elegido. Un único modal para toda la pantalla. -->

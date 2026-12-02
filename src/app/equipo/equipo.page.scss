@@ -1,0 +1,98 @@
+/* Mensajes de carga y de error, centrados en la pantalla. */
+.estado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 12px;
+  text-align: center;
+}
+
+/*
+ * Cuadrícula de espacios: una columna en pantallas angostas y dos o más
+ * a medida que hay lugar.
+ */
+.equipo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+
+/* Panel de un espacio. El borde toma el color del primer tipo del pokémon. */
+.panel {
+  --background: linear-gradient(135deg, #2c3550, #1b2133);
+  --color: #fff;
+  margin: 0;
+  border: 3px solid var(--acento, #5b6b8a);
+  border-radius: 16px;
+}
+
+.espacio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 92px;
+  padding: 8px 12px;
+}
+
+/* La imagen sobresale levemente del panel por la izquierda. */
+.sprite {
+  flex-shrink: 0;
+  width: 96px;
+  height: 96px;
+  margin: -8px 0 -8px -8px;
+  object-fit: contain;
+}
+
+.datos {
+  flex: 1;
+  min-width: 0;
+
+  h2 {
+    margin: 0;
+    overflow: hidden;
+    font-size: 1.1rem;
+    font-weight: 700;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}
+
+.especie {
+  display: block;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Los tipos ocupan el lugar de la barra de vida. */
+.tipos {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+ion-chip {
+  --color: #fff;
+  justify-content: center;
+  min-width: 76px;
+  height: 24px;
+  margin: 2px 4px 2px 0;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+/* Espacio sin pokémon: borde punteado y texto atenuado. */
+.panel.libre {
+  --background: rgba(255, 255, 255, 0.04);
+  border-style: dashed;
+  box-shadow: none;
+}
+
+.vacio {
+  flex: 1;
+  margin: 0;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+}
