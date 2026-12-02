@@ -1,0 +1,64 @@
+/* Mensajes de carga y de error, centrados en la pantalla. */
+.estado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 12px;
+  text-align: center;
+}
+
+.seccion {
+  padding: 12px 16px 0;
+
+  h2 {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  h3 {
+    margin: 16px 0 4px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--ion-color-medium);
+  }
+}
+
+.ayuda {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: var(--ion-color-medium);
+}
+
+.centrado {
+  padding: 16px;
+  text-align: center;
+}
+
+.selector,
+.grupo {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+ion-chip {
+  --color: #fff;
+  justify-content: center;
+  min-width: 90px;
+  margin: 3px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Tipos del selector: atenuados hasta que se eligen. */
+.tipo {
+  opacity: 0.55;
+  cursor: pointer;
+
+  &.activo {
+    opacity: 1;
+    outline: 2px solid #fff;
+  }
+}
